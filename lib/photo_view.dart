@@ -584,6 +584,7 @@ PhotoViewScaleState defaultScaleStateCycle(PhotoViewScaleState actual) {
       return PhotoViewScaleState.initial;
     case PhotoViewScaleState.zoomedIn:
     case PhotoViewScaleState.zoomedOut:
+    case PhotoViewScaleState.maxScale:
       return PhotoViewScaleState.initial;
   }
 }

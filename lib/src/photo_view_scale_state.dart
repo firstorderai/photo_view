@@ -3,6 +3,7 @@ enum PhotoViewScaleState {
   initial,
   covering,
   originalSize,
+  maxScale,
   zoomedIn,
   zoomedOut,
 }

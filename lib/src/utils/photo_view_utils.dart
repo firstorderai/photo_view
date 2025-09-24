@@ -21,6 +21,8 @@ double getScaleForScaleState(
           scaleBoundaries);
     case PhotoViewScaleState.originalSize:
       return _clampSize(1.0, scaleBoundaries);
+    case PhotoViewScaleState.maxScale:
+      return _clampSize(scaleBoundaries.maxScale, scaleBoundaries);
   }
 }
 
